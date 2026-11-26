@@ -1,0 +1,1 @@
+printf("Saldo akhir %s = %d", d.nama, d.saldo);
