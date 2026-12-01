@@ -5,7 +5,7 @@ nilaiRata2 = sum(nilai) / len(nilai)
 
 nilai.sort()
 
-print(f"Nilai urut: {nilai}")
-print(f"Tertinggi: {nilaiTertinggi}")
-print(f"Terendah: {nilaiTerendah}")
-print(f"Rata-rata: {nilaiRata2:.2f}")   
+print(f"Nilai urut : {nilai}")
+print(f"Tertinggi : {nilaiTertinggi}")
+print(f"Terendah : {nilaiTerendah}")
+print(f"Rata-rata : {nilaiRata2:.2f}")   

@@ -1,4 +1,4 @@
-daftarBarang = input().split()
+daftarBarang = input().split(", ")
 tambahBarang = input()
 sudahBeli = input()
 
@@ -9,5 +9,5 @@ if sudahBeli in daftarBarang:
 else:
     print(f"{sudahBeli} tidak ada di daftar")
 
-print(f"Daftar belanjaan: {daftarBarang}")
-print(f"Jumlah barang: {len(daftarBarang)}")
+print(f"Daftar belanja : {daftarBarang}")
+print(f"Jumlah barang : {len(daftarBarang)}")    
